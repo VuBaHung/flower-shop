@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-17T21:56:21.927Z",
+  "takenAt": "2026-12-18T12:21:17.438Z",
   "products": [
     {
       "_id": "6a9ba761f7e4d9f334e1a136",
@@ -1241,6 +1241,28 @@
       "sort": 12,
       "createdAt": "2026-12-08T11:13:12.049Z",
       "updatedAt": "2026-12-08T11:13:12.049Z"
+    },
+    {
+      "_id": "6b252501b77975d4d278dfd3",
+      "code": "HB-0065",
+      "name": "Mã 65",
+      "price": 370000,
+      "occasions": [
+        "sinh-nhat",
+        "tinh-yeu",
+        "hang-ngay"
+      ],
+      "size": "Ngang 45-50cm",
+      "images": [
+        "https://res.cloudinary.com/dan5lrpon/image/upload/v1797596320/flower-shop/evweieplbctyvgbrszho.jpg",
+        "https://res.cloudinary.com/dan5lrpon/image/upload/v1797596322/flower-shop/ip1lb9u0hqshvmzffehz.jpg",
+        "https://res.cloudinary.com/dan5lrpon/image/upload/v1797596323/flower-shop/sb80fnxce9ldu0sbdnhu.jpg"
+      ],
+      "status": "active",
+      "featured": false,
+      "sort": 12,
+      "createdAt": "2026-12-18T12:20:17.154Z",
+      "updatedAt": "2026-12-18T12:20:17.154Z"
     }
   ],
   "occasions": [
